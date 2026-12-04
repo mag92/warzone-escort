@@ -1,0 +1,37 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://b7dti2i73cxrj"
+path="res://.godot/imported/guardian_Guardian_AmberVisor_emissive.webp-5d51bd8ad9352c53bcd41cf2b0532f9c.ctex"
+metadata={
+"vram_texture": false
+}
+generator_parameters={
+"md5": "8ec29d5b613ea6fee4334d96e0773ced"
+}
+
+[deps]
+
+source_file="res://assets/characters/guardian_Guardian_AmberVisor_emissive.webp"
+dest_files=["res://.godot/imported/guardian_Guardian_AmberVisor_emissive.webp-5d51bd8ad9352c53bcd41cf2b0532f9c.ctex"]
+
+[params]
+
+compress/mode=0
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=1

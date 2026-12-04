@@ -1,0 +1,24 @@
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+<body style="margin:0;background:#222"><script type="module">
+import * as T from 'three';
+import {preloadHumans, makeHuman} from './src/assets/humans.js';
+const q=new URLSearchParams(location.search);
+const r=new T.WebGLRenderer({antialias:true});r.setSize(1280,720);document.body.appendChild(r.domElement);
+r.outputColorSpace=T.SRGBColorSpace;
+const s=new T.Scene();s.background=new T.Color(0x889aab);const c=new T.PerspectiveCamera(35,16/9,.1,100);
+s.add(new T.HemisphereLight(0xdde8ff,0x554433,1.6));const d=new T.DirectionalLight(0xffe0c0,2.5);d.position.set(3,5,4);s.add(d);
+const floor=new T.Mesh(new T.PlaneGeometry(40,40),new T.MeshStandardMaterial({color:0x555048}));floor.rotation.x=-Math.PI/2;s.add(floor);
+const ok=await preloadHumans(); document.title='ready '+ok;
+const teams=(q.get('teams')||'guardian,rookie,raider,raider').split(',');
+const hs=[];
+teams.forEach((t,i)=>{const h=makeHuman({team:t});h.root.position.x=(i-(teams.length-1)/2)*1.6;s.add(h.root);hs.push(h);});
+const mode=q.get('mode')||'aim';
+const phase=+(q.get('phase')||0.0);
+hs.forEach((h,i)=>{
+ const o={speed:mode==='walk'?1.6:mode==='run'?5:0, phase:+(q.get('ph')||2.5), aim:mode==='aim'?1:(mode==='low'?0:0.5), aimPitch:+(q.get('pitch')||0), crouch:mode==='crouch'?1:0, flinch:mode==='flinch'?1:0};
+ h.pose({...o,phase:0}); h.pose(o);
+ h.root.rotation.y=+(q.get('yaw')||0.0);
+});
+c.position.set(+(q.get('cx')||0),+(q.get('cy')||1.4),+(q.get('cz')||-5.5)); c.lookAt(0,+(q.get('ly')||1.0),0);
+window.hs=hs;window.S=s;window.R=r;window.C=c;r.render(s,c);window.done=1;
+</script>

@@ -1,0 +1,37 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://bgqb0umnii5xo"
+path="res://.godot/imported/raider_b_RaiderB_VisorSlit_albedo.webp-1c372d15ea96be128041afb60dad0111.ctex"
+metadata={
+"vram_texture": false
+}
+generator_parameters={
+"md5": "965b425b9af06f32961e5abfa12f0c1e"
+}
+
+[deps]
+
+source_file="res://assets/characters/raider_b_RaiderB_VisorSlit_albedo.webp"
+dest_files=["res://.godot/imported/raider_b_RaiderB_VisorSlit_albedo.webp-1c372d15ea96be128041afb60dad0111.ctex"]
+
+[params]
+
+compress/mode=0
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=1

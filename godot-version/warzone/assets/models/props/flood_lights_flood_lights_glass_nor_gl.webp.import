@@ -1,0 +1,37 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://bsw4lxblybq8j"
+path="res://.godot/imported/flood_lights_flood_lights_glass_nor_gl.webp-49c298820f37ed3fe92152c43fca4119.ctex"
+metadata={
+"vram_texture": false
+}
+generator_parameters={
+"md5": "38f324450ae2a62eb8118c87d96e4540"
+}
+
+[deps]
+
+source_file="res://assets/models/props/flood_lights_flood_lights_glass_nor_gl.webp"
+dest_files=["res://.godot/imported/flood_lights_flood_lights_glass_nor_gl.webp-49c298820f37ed3fe92152c43fca4119.ctex"]
+
+[params]
+
+compress/mode=0
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=1

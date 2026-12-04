@@ -1,0 +1,4 @@
+.godot/
+*.blend1
+godot-version/dist/
+__pycache__/

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>WARZONE: ESCORT</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+<style>
+  html,body{margin:0;height:100%;overflow:hidden;background:#141215;color:#eef2f5;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+  #view{position:fixed;left:0;top:0;width:100vw;height:100vh;display:block}
+  #hud{position:fixed;inset:0;pointer-events:none;z-index:10}
+  #boot{position:fixed;inset:0;z-index:5;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px}
+  #boot h1{letter-spacing:.16em;margin:0 0 8px}
+  #boot p{max-width:560px;line-height:1.5;opacity:.85}
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="hud"></div>
+<div id="boot">
+  <h1>WARZONE: ESCORT</h1>
+  <p>Loading… Controls: WASD move · Mouse aim · LMB fire · R reload · Shift sprint · Q Rookie hold/advance · Arrow keys aim without mouse.</p>
+  <noscript><p>This game needs JavaScript and WebGL.</p></noscript>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
